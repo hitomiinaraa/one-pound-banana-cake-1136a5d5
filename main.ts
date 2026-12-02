@@ -1,3 +1,4 @@
+// A calm detail can steady the whole frame.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `BANANA POUND CAKE
